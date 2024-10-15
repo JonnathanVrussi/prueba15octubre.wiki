@@ -8,7 +8,7 @@
     <header class="header" >
 
         <div class="menu contanier">
-            <p>Bienvenidos al mejor casino del mundo</p>
+            <p>Jefferson estuvo aqui</p>
             <a href="#" clas="logo" >logo</a>
             <input type="checkbox" id="menu" />
             <label for="menu"></label>
