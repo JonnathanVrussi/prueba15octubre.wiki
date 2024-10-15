@@ -5,6 +5,22 @@
     <title>Mi primer WEB</title>
   </head>
   <body>
+    <header class="header" >
+
+        <div class="menu contanier">
+            <p>Bienvenidos al mejor casino del mundo</p>
+            <a href="#" clas="logo" >logo</a>
+            <input type="checkbox" id="menu" />
+            <label for="menu"></label>
+</label>
+        <nav class="navbar">
+            <ul>
+                
+            </ul>
+
+        </nav>
+        </div>
+    </header>
     <div id="una capa">
       <h1>Hola mundo!</h1>
       <p>Este es un ejemplo del uso de HTML para crear un documento web que nuestro navegador es capaz de interpretar.</p>
